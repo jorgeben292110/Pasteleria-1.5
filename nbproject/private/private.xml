@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/controlador/controladorSugerencia.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/carrito.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/ProductoDAO.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/sugerencias.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/libro.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/DetalleCompraDTO.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/ReclamacionDAO.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/DetalleDAO.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/mensaje.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/controlador/controladorPDF.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/login.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/controlador/controladorReclamacion.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/controlador/controladorProducto.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/controlador/controladorPregunta.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/Compra.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/controlador/controladorCompra.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/CompraDAO.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/index.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/UserDAO.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/SugerenciaDAO.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/nosotros.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/insugerencias.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/compras.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/PreguntaDAO.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/Detalle.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/inproductos.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/User.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/miscompras.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/preguntas.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/contactanos.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/Reclamacion.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/controlador/controladorUser.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/Pregunta.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/inpreguntas.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/Tarjeta.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/src/java/Modelo/Sugerencia.java</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/registro.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/Pago.jsp</file>
+            <file>file:/C:/Users/leoch/OneDrive/Escritorio/Pasteleria-1.5/web/detallecompras.jsp</file>
+        </group>
+    </open-files>
+</project-private>
